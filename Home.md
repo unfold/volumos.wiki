@@ -1,0 +1,1 @@
+- http://www.openremote.org/display/docs/OpenRemote+2.0+How+To+-+Denon+HTTP+Control
