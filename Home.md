@@ -1,2 +1,2 @@
 - http://www.openremote.org/display/docs/OpenRemote+2.0+How+To+-+Denon+HTTP+Control
-- Minimum volume value is -80db and maximum is 18db
+- [Minimum volume value is -80db and maximum is 18db](http://denon.custhelp.com/app/answers/detail/a_id/136/~/relative-and-absolute-volume-ranges)
